@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0F172A"/>
+<circle cx="1020" cy="90" r="340" fill="#3B82F6" opacity="0.16"/>
+<circle cx="120" cy="580" r="260" fill="#3B82F6" opacity="0.10"/>
+<text x="80" y="120" font-family="Arial,sans-serif" font-size="30" letter-spacing="6" fill="#93C5FD">MOREIRA WEB STUDIO</text>
+<text x="78" y="250" font-family="Arial,sans-serif" font-size="84" font-weight="800" fill="#F8FAFC">Sua empresa merece</text>
+<text x="78" y="345" font-family="Arial,sans-serif" font-size="84" font-weight="800" fill="#F8FAFC">mais que um perfil.</text>
+<text x="80" y="440" font-family="Arial,sans-serif" font-size="36" fill="#CBD5E1">Sites, landing pages e catálogos digitais</text>
+<text x="80" y="492" font-family="Arial,sans-serif" font-size="36" fill="#CBD5E1">com prévia sem compromisso.</text>
+<rect x="80" y="528" width="430" height="58" rx="29" fill="#2563EB"/>
+<text x="295" y="566" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#FFFFFF" text-anchor="middle">A partir de R$ 497 · 3 a 5 dias</text>
+<text x="1120" y="566" font-family="Arial,sans-serif" font-size="27" fill="#93C5FD" text-anchor="end">moreirawebstudio.com.br</text>
+</svg>
