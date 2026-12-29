@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; script-src https://static.cloudflareinsights.com 'sha256-bf5Fprfg/M16sG5Ox66yAGBCyKUBG0nP0ptW3YdJhiw=' 'sha256-/C9M5ikROlJ91AgjWRikzrg3JK+L9Gtfsc4y6UJqIks='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://cloudflareinsights.com; media-src 'none'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'none'; script-src https://static.cloudflareinsights.com 'sha256-LIP3QtVGhwdQWG+xBpaTglfC3ZwixKQJuefodpTU=' 'sha256-bf5Fprfg/M16sG5Ox66yAGBCyKUBG0nP0ptW3YdJhiw=' 'sha256-/C9M5ikROlJ91AgjWRikzrg3JK+L9Gtfsc4y6UJqIks='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://cloudflareinsights.com; media-src 'none'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'none'; upgrade-insecure-requests
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
